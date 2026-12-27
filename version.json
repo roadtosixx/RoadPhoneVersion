@@ -1,8 +1,16 @@
 {
-  "version": "2.9.2",
-"changelog": [
-    "The biggest update since 2.5!",
-    "Many new updates, features and bugfixes!"
-],
+  "version": "3.0.0",
+  "changelog": [
+    "3.0.0 is here! The phone that lives in your city.",
+    "-Real reception: lose signal and your calls drop, messages wait for you",
+    "-Mobile Jammer: knock out every phone around you, until the police find it",
+    "-RoadTag: track your car, your bike or your bag",
+    "-RoadCode: scannable codes for websites, contacts, reviews and apps",
+    "-Routines: your phone acts on its own",
+    "-Messages: reactions, edit, unsend, pinned chats",
+    "-Maps: turn-by-turn directions on real roads",
+    "-Notes, Weather and 30 more apps got a big upgrade",
+    "Free update for 2.9 owners. Back up your database before you update!"
+  ],
   "type": "important"
 }
