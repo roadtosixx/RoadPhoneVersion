@@ -1,16 +1,20 @@
 {
-  "version": "3.0.0",
+  "version": "3.1.1",
   "changelog": [
-    "3.0.0 is here! The phone that lives in your city.",
-    "-Real reception: lose signal and your calls drop, messages wait for you",
-    "-Mobile Jammer: knock out every phone around you, until the police find it",
-    "-RoadTag: track your car, your bike or your bag",
-    "-RoadCode: scannable codes for websites, contacts, reviews and apps",
-    "-Routines: your phone acts on its own",
-    "-Messages: reactions, edit, unsend, pinned chats",
-    "-Maps: turn-by-turn directions on real roads",
-    "-Notes, Weather and 30 more apps got a big upgrade",
-    "Free update for 2.9 owners. Back up your database before you update!"
+    "3.1.1 is here! Everything from 3.1, plus an important fix.",
+    "-Fixed: the phone did not appear in 3.1.0. Please update if you use 3.1.0!",
+    "-Fixed: Maps jumped to another place when zooming out and back in",
+    "-Compact cards for posts shared in a Connect chat",
+    "-Wallet: optional CitizenID on the ID card and licenses (QBCore and Qbox)",
+    "-Emergency: call for help and send your location from the Lock Screen",
+    "-Medical ID with blood type, allergies and emergency contacts",
+    "-App Lock: lock any app or hide it",
+    "-Messages: polls, Send Later, contact cards and a search inside messages",
+    "-Call waiting and declining with a short message",
+    "-Home Screen: widget stacks, Large widgets and quick actions",
+    "-Maps: your next turn stays in the Live Bar",
+    "-Shared notes, location reminders and photo markup",
+    "Free update. No SQL to import. Back up your database before you update!"
   ],
   "type": "important"
 }
